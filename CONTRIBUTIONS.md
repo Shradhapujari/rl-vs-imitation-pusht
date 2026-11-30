@@ -31,7 +31,8 @@ BC/demo-buffer hybrids, UCB reward-shaping bandit). Owns scope, `docs/decisions.
 Owns: Diffusion Policy at 2-4 demo fractions (and ACT, BC). Takes over the imitation code listed
 above under MM.
 
-- _Add entries as PRs land._
+- 2026-11-30: `train_il.sh` logs training hours from sessions cut off by a disconnect, and
+  resumes from the newest numbered checkpoint when `checkpoints/last` is missing (ZP-3, #11).
 
 ## Shradha Pujari (SP): evaluation and results workstream
 
