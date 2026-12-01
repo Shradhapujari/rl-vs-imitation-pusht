@@ -36,4 +36,5 @@ above under MM.
 Owns: the shared evaluation script, compute and cost accounting, results pipeline and plots. Takes
 over the evaluation and results code listed above under MM.
 
-- _Add entries as PRs land._
+- 2026-11-30: `scripts/crosscheck_lerobot_eval.py`: checks our 50 test start states equal
+  `lerobot-eval --seed=1000`'s, and compares the two evaluators per episode (SP-4, #18).
