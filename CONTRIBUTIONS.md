@@ -36,4 +36,5 @@ above under MM.
 Owns: the shared evaluation script, compute and cost accounting, results pipeline and plots. Takes
 over the evaluation and results code listed above under MM.
 
-- _Add entries as PRs land._
+- 2026-11-30: Results files that merge cleanly: one `results/evals/<run_id>.csv` per run, read back
+  with `load_evals()`; interface section 2.5 and its test updated (SP-7, #26).
