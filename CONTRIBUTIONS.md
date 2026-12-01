@@ -36,4 +36,5 @@ above under MM.
 Owns: the shared evaluation script, compute and cost accounting, results pipeline and plots. Takes
 over the evaluation and results code listed above under MM.
 
-- _Add entries as PRs land._
+- 2026-11-30: W&B run names `<initials>-<experiment>-s<seed>` in `tracking.py` and `train_il.sh`
+  (initials from `PUSHTBENCH_INITIALS`); one W&B row per person in the README (SP-3, #17).
