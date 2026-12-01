@@ -40,3 +40,5 @@ over the evaluation and results code listed above under MM.
   with `load_evals()`; interface section 2.5 and its test updated (SP-7, #26).
 - 2026-11-30: Provenance columns `config_path, dataset_repo, dataset_revision, wandb_run_id`, filled
   by all five callers; old results files get the new header on their next row (SP-2, #16).
+- 2026-11-30: Compute and cost accounting: hours per run and over all runs, cost from
+  `configs/cost_rates.yaml`, and a compute table by hardware in `results/SUMMARY.md` (SP-5, #19).
