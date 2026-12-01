@@ -36,4 +36,5 @@ above under MM.
 Owns: the shared evaluation script, compute and cost accounting, results pipeline and plots. Takes
 over the evaluation and results code listed above under MM.
 
-- _Add entries as PRs land._
+- 2026-11-30: `device` names the CPU model (e.g. `cpu:Apple M4 Pro`), not just `cpu:arm` on Apple
+  Silicon; found by running the results pipeline on the first BC rows (SP-6, #20).

@@ -6,7 +6,7 @@ import pytest
 
 from pushtbench.evaluate import TEST_SEED_START, evaluate_and_log, run_episodes
 from pushtbench.policies import RandomPolicy
-from pushtbench.results import EVAL_COLUMNS, append_eval_row, wilson_interval
+from pushtbench.results import EVAL_COLUMNS, append_eval_row, device_name, wilson_interval
 
 
 def test_same_seeds_same_results():
@@ -51,3 +51,8 @@ def test_gifs_written(isolated_results, tmp_path):
     assert len(res["gifs"]) == 1
     ((kind, info),) = res["gifs"].items()
     assert (tmp_path / "gifs" / f"random_{kind}.gif").stat().st_size > 1000
+
+
+def test_cpu_device_names_the_chip():
+    name = device_name("cpu")
+    assert name.startswith("cpu:") and name not in ("cpu:", "cpu:arm", "cpu:arm64", "cpu:x86_64")
